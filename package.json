@@ -1,0 +1,29 @@
+{
+  "name": "sqlite-second-brain-dashboard",
+  "version": "1.0.0",
+  "description": "Unified web dashboard for managing SQLite databases across real estate, todos, and notes",
+  "main": "sqlite-dashboard-app.js",
+  "scripts": {
+    "start": "node sqlite-dashboard-app.js",
+    "dev": "node sqlite-dashboard-app.js"
+  },
+  "keywords": [
+    "sqlite",
+    "dashboard",
+    "real-estate",
+    "todo",
+    "second-brain",
+    "knowledge-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
